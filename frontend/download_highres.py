@@ -2,6 +2,8 @@ import urllib.request
 import json
 import os
 
+import utils.transport
+import utils.session
 def download_wiki_image(title, filename):
     url = f"https://en.wikipedia.org/w/api.php?action=query&titles={title}&prop=pageimages&format=json&pithumbsize=800"
     try:
